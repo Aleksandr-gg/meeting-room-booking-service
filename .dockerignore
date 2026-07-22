@@ -1,0 +1,43 @@
+# Git
+.git
+.gitattributes
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Local databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+meeting_room.db*
+
+# IDE
+.vscode/
+.idea/
+
+# Tests and coverage
+tests/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Operating system files
+.DS_Store
+Thumbs.db
